@@ -1,4 +1,6 @@
 .env
+panel_config.json
+dashboard_preview.png
 __pycache__/
 *.pyc
 .pytest_cache/
